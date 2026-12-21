@@ -1,10 +1,8 @@
 
 import pandas as pd
 
-# Read the CSV file
 df = pd.read_csv("data/raw/all_tickets.csv")
 
-# Display the first 5 rows
 print("\nFirst 5 records:")
 print(df.head())
 
